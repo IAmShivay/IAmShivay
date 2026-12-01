@@ -1,5 +1,5 @@
 # Hi there, I'm Shivay Sharma 👋
-## MERN Full Stack Developer | 2+ Years Experience
+## MERN Full Stack Developer | 3+ Years Experience
 
 Passionate full-stack developer building scalable web applications and AI-powered business solutions. I transform ideas into robust, user-friendly products that drive real value.
 
